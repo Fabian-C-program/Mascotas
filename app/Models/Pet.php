@@ -7,6 +7,8 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class Pet extends Model
 {
+    use HasFactory;
+    
     //habilitamos la asignación masiva
     protected $fillable = ['name', 'species', 'age'];
 }
