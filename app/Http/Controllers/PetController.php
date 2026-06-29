@@ -8,9 +8,18 @@ use Illuminate\Http\Request;
 class PetController extends Controller
 {
     // método para obtener datos y paginarlos
-    public function index()
+    public function index(Request $request)
     {
-        $pets = pet::latest()->paginate(5);
+        
+        $query = Pet::query();    
+    
+        if ($request->has('buscar'))
+            {
+                $query->where('species', 'LIKE', '%' . $request->buscar . '%');
+            }
+
+        $pets = $query->latest()->paginate(5)->appends($request->query());
+        
         return view('pets.index', compact('pets'));
     }
 
