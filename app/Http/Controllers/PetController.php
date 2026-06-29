@@ -26,9 +26,9 @@ class PetController extends Controller
         $request->validate
         (
             [
-                'name' => 'required'|'string'|'max:255',
-                'species' => 'required'|'string'|'max:255',
-                'age' => 'required'|'integer'|'min:0',
+                'name' => 'required|string|max:255',
+                'species' => 'required|string|max:255',
+                'age' => 'required|integer|min:0',
             ]
         );
         pet::create($request->all());
