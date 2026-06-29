@@ -1,15 +1,29 @@
---Proyecto: Aplicación web de Mascotas--
+# 🐾 Proyecto: Aplicación Web de Mascotas
 
-Objetivos: aprender a implementar migraciones/modelos, controllers, factorys, seeds, vistas (con layouts) y aplicar
-filtros de búsqueda.
+Este repositorio contiene un proyecto de práctica desarrollado en **Laravel**, enfocado en la gestión y administración de datos de mascotas.
 
-Tareas a realizar para el proyecto:
+---
 
-1- crear la migración/modelo
-2- Definir la estructura. Una vez completa, correr el comando: php artisan migrate
-3- Definir en el modelo que campos de la mascota pueden ser llenados de forma segura a travez de formularios
-4- Aplicar lógicas de control (obtener, guardar y paginar)
-5- Definir rutas correspondientes
-6- Crear las vistas blade correspondientes 
-7- Generar los datos de prueba utilizando factory y seeds
-8- Crear filtros de búsqueda
+## Objetivos del Proyecto
+Aprender e implementar los conceptos fundamentales del framework:
+*   **Base de datos:** Migraciones, Modelos, Factories y Seeds.
+*   **Arquitectura:** Controladores y Rutas.
+*   **Interfaz:** Vistas estructuradas con Layouts en Blade.
+*   **Funcionalidades:** Lógica de filtrado de búsqueda y paginación.
+
+---
+
+## Tareas a realizar
+Seguir un flujo ordenado para completar el desarrollo de la aplicación:
+
+- [ ] **1.** Crear la migración y el modelo para las mascotas.
+- [ ] **2.** Definir la estructura de la tabla y ejecutar el comando:
+  ```bash
+  php artisan migrate
+  ```
+- [ ] **3.** Configurar en el modelo los campos seguros para asignación masiva (`$fillable`) a través de formularios.
+- [ ] **4.** Desarrollar la lógica de control para obtener, guardar y paginar los registros de las mascotas.
+- [ ] **5.** Definir las rutas correspondientes en el archivo `routes/web.php`.
+- [ ] **6.** Diseñar y crear las vistas Blade utilizando layouts heredados.
+- [ ] **7.** Generar datos de prueba automatizados utilizando Factories y Seeders.
+- [ ] **8.** Implementar los filtros de búsqueda dinámicos para el listado.
